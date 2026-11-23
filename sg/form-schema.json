@@ -142,8 +142,10 @@
                 "log_retention_days": {
                   "title": "Log retention days",
                   "type": "number",
-                  "description": "Retention of the storage access logs in Log Analytics",
-                  "default": 90
+                  "description": "Retention of the storage access logs in Log Analytics, 30 to 730 days",
+                  "default": 90,
+                  "minimum": 30,
+                  "maximum": 730
                 },
                 "tags": {
                   "title": "Tags",

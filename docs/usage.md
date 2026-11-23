@@ -51,5 +51,6 @@ Costs are low for demo traffic. Storage, transactions and log ingestion are bill
 
 ## Limits
 
+- The site always shows the two sample pages that come with the template (`index.html` and `404.html`). You cannot change the content from the form or from the workflow inputs. To publish your own pages, change the files in the `site/` folder of your own copy of the repository
 - No CDN: no caching, no WAF and no custom domain with HTTPS
 - The site uses the Microsoft address `*.web.core.windows.net`
